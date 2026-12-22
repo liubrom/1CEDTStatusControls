@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: EDT Status Controls
+Bundle-SymbolicName: io.github.liubrom.edt.statuscontrols;singleton:=true
+Bundle-Version: 1.0.0
+Bundle-Vendor: EDT Status Controls
+Bundle-RequiredExecutionEnvironment: JavaSE-25
+Require-Bundle: org.eclipse.core.commands,
+ org.eclipse.ui,
+ org.eclipse.ui.workbench,
+ org.eclipse.e4.ui.model.workbench,
+ org.eclipse.jface,
+ org.eclipse.swt,
+ org.eclipse.equinox.preferences,
+ org.eclipse.e4.core.services,
+ org.eclipse.e4.ui.workbench,
+ org.osgi.service.prefs,
+ org.osgi.service.event
+
